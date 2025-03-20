@@ -9,3 +9,9 @@ https://colab.research.google.com/drive/1yFPlyPUbhk64aUuSUTsBMZJsAqPQSsre
 
 Ken AI workflow
 https://grok.com/share/bGVnYWN5_efa9e179-8381-40fd-b256-24f38a0c6b9f
+
+weather_data_10k.csv
+https://drive.google.com/file/d/12n7kcp7Us3RtGNGUOcvDmU39eG8KDx_s/view?usp=sharing
+
+weather_data_107k.csv
+https://drive.google.com/file/d/1Ij9R9C1PhOqs7b8aNzWwmq0GBbS_K1DO/view?usp=sharing
